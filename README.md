@@ -1,5 +1,7 @@
 # AlphaAudit™: SEC Filing vs. Real-World Decoupling & Evidence Engine
 
+[How it works](https://www.byanujpatel.online/projects/alphaaudit/) · [More projects by Anuj Patel](https://www.byanujpatel.online/projects/)
+
 AlphaAudit is an autonomous pre-earnings predictive intelligence engine engineered for **Track 2 (Finance & Market Intelligence)**. It bridges the gap between corporate disclosures and reality by scraping official SEC filing statements and cross-referencing them against live, alternative web signals to calculate a numerical **Decoupling Coefficient**—backed by live Scraping Browser screenshot evidence.
 
 ---
